@@ -1,9 +1,9 @@
 # Main title
-Trying out the `[[_TOC_]]` syntax for generating table of contents.
 
 ** Table of contents ** 
-- [11](### Subsubtitle 11)
-- [12](### Subsubtitle 12)
+- [Subtitle 1](## Subtitle 1)
+  - [Subsubtitle 11](### Subsubtitle 11)
+  - [Subsubtitle 12](### Subsubtitle 12)
 
 [[_TOC_]]
 ## Subtitle 1
